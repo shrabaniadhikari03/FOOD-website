@@ -1,0 +1,82 @@
+@media (max-width: 1024px) {
+  /* About Section */
+}
+
+@media (max-width: 991px) {
+  /* custom class  */
+  .text-content {
+    width: 100%;
+  }
+
+  /* navbar brand  */
+  .navigation-wrap .navbar-brand img {
+    height: 61px;
+  }
+  .navigation-wrap {
+    text-align: center;
+    background-color: var(--white-color);
+  }
+  .navigation-wrap .nav-link {
+    line-height: 30px;
+  }
+
+  /* banner design  */
+  .top-banner {
+    padding: 150px 0 150px;
+  }
+
+  /* carousel design   */
+  .testimonial-section .carousel-item .carousel-caption p {
+    padding: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  /* custom css  */
+  h1 {
+    font-size: 44px;
+  }
+  h2 {
+    font-size: 32px;
+    line-height: 40px;
+  }
+
+  /* top banner  */
+
+  .top-banner {
+    padding: 174px 0 150px;
+  }
+
+  /* story section  */
+  .story-section {
+    height: auto;
+    padding: 48px 0;
+  }
+
+  /* carousel section  */
+  .testimonial-section .carousel-item {
+    padding: 176px 50px;
+  }
+
+  /* newsletter  */
+  .newsletter {
+    width: 75%;
+  }
+  .newsletter .main-btn {
+    width: 100%;
+    margin-top: 16px;
+  }
+
+  /* footer  */
+  .footer .footer-link,
+  .footer a i {
+    padding: 0 11px;
+  }
+}
+
+@media (max-width: 330px) {
+  /* carousel design  */
+  .testimonial-section .carousel-item {
+    padding: 208px 50px;
+  }
+}
